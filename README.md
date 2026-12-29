@@ -44,7 +44,7 @@ Prac2-DeepLearning-UTH-CIFAR10/
 | **3** | **Minh Huy** | `@huynm8926-arch` | VGG16 | Phần 2, 5, 7 (VGG16): Kiến trúc, huấn luyện, đánh giá Test Set & Confusion Matrix | `#3` |
 | **4** | **Dương Bảo** | `@duonggiabao296-wq` | DenseNet121 | Phần 2, 5, 7 (DenseNet121): Kiến trúc, huấn luyện, đánh giá Test Set & Confusion Matrix | `#4` |
 | **5** | **Thành Danh** | *Cập nhật sau* | TensorBoard & Evaluation | Phần 6, 7: Gom log `runs/` chạy TensorBoard tổng hợp, lập bảng so sánh & phân tích sâu 3 mô hình | `#5` |
-| **6** | **Thành Lưu** | *Cập nhật sau* | Kết luận, Báo cáo & Slide | Phần 8: Viết Kết luận tổng thể, biên tập Báo cáo Word/PDF và thiết kế Slide thuyết trình | `#6` |
+| **6** | **Thành Lưu** | *Cập nhật sau* | Kết luận, Báo cáo & Slide | Phần 8: Viết Kết luận tổng thể| `#6` |
 
 ---
 
@@ -64,4 +64,6 @@ git add .
 git commit -m "Hoan thanh phan <ten-phan-viec>"
 git push -u origin feat/<ten-phan-viec>
 ```
-Sau đó mở GitHub $ightarrow$ bấm **Compare & pull request** $ightarrow$ ghi `Closes #<số-issue>` trong mô tả PR để Leader (`@hoainam19042006`) kiểm tra và Merge.
+Sau đó mở GitHub $
+ightarrow$ bấm **Compare & pull request** $
+ightarrow$ ghi `Closes #<số-issue>` trong mô tả PR để Leader (`@hoainam19042006`) kiểm tra và Merge.
