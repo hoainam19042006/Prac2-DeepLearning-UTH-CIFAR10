@@ -1,0 +1,18 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets & Model Checkpoints (tránh đẩy file >100MB lên GitHub)
+data/
+checkpoints/
+*.pth
+*.pt
+*.tar.gz
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
