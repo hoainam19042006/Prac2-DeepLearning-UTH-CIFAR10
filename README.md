@@ -30,9 +30,6 @@ Prac2-DeepLearning-UTH-CIFAR10/
     ├── 04_tensorboard.ipynb           # Thành Danh: Phần 6 (TensorBoard Scalars, Graphs, Images)
     └── 05_evaluation_conclusion.ipynb # Thành Lưu: Phần 7, 8 (So sánh 3 mô hình & Kết luận)
 ```
-
-> **Lưu ý:** Thư mục `data/` (CIFAR-10), `checkpoints/` (`*.pth`) và `venv/` đã được đưa vào `.gitignore` để không vượt quá giới hạn dung lượng 100 MB của GitHub.
-
 ---
 
 ## 3. Phân công công việc nhóm (6 thành viên — 100% thực hành code & phân tích trong Notebook)
@@ -43,8 +40,8 @@ Prac2-DeepLearning-UTH-CIFAR10/
 | **2** | **Tiến Lợi** | `@TienLoi2006` | Phần 2, 5 (ResNet18) | Phân tích ResNet18; thực nghiệm Hyperparameter (`Adam`/`SGD`, `lr`, `bs`) & so sánh TL vs. FT (`layer4`) | `#2` |
 | **3** | **Minh Huy** | `@huynm8926-arch` | Phần 2, 5, 7 (VGG16) | Phân tích VGG16; huấn luyện VGG16 (TL & FT `features[24:]`), đánh giá Test Set & Confusion Matrix | `#3` |
 | **4** | **Dương Bảo** | `@duonggiabao296-wq` | Phần 2, 5, 7 (DenseNet121) | Phân tích DenseNet121; huấn luyện DenseNet121 (TL & FT `denseblock4`), đánh giá Test Set & Confusion Matrix | `#4` |
-| **5** | **Thành Danh** | *Cập nhật sau* | Phần 6 (TensorBoard) | Cấu hình `SummaryWriter`, gom log `runs/` chạy TensorBoard tổng hợp (`Scalars`, `Graphs`, `Images`), phân tích Overfitting | `#5` |
-| **6** | **Thành Lưu** | *Cập nhật sau* | Phần 7, 8 (Đánh giá & Kết luận) | Lập bảng & biểu đồ so sánh 3 mô hình trên Test Set, phân tích Confusion Matrix & viết Phần 8 Kết luận trong Notebook | `#6` |
+| **5** | **Thành Danh** |  | Phần 6 (TensorBoard) | Cấu hình `SummaryWriter`, gom log `runs/` chạy TensorBoard tổng hợp (`Scalars`, `Graphs`, `Images`), phân tích Overfitting | `#5` |
+| **6** | **Thành Lưu** | | Phần 7, 8 (Đánh giá & Kết luận) | Lập bảng & biểu đồ so sánh 3 mô hình trên Test Set, phân tích Confusion Matrix & viết Phần 8 Kết luận trong Notebook | `#6` |
 
 ---
 
@@ -64,4 +61,5 @@ git add .
 git commit -m "Hoan thanh phan <ten-phan-viec>"
 git push -u origin feat/<ten-phan-viec>
 ```
-Sau đó mở GitHub $ightarrow$ bấm **Compare & pull request** $ightarrow$ ghi `Closes #<số-issue>` trong mô tả PR để Leader (`@hoainam19042006`) kiểm tra và Merge.
+
+
