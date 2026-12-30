@@ -1,0 +1,3 @@
+mode,total_params,trainable_params,trainable_pct
+transfer,134301514,40970,0.030505985211752712
+finetune,134301514,7120394,5.30179726789975
