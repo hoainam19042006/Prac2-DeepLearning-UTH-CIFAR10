@@ -151,12 +151,13 @@ def test_fit_model_writes_tensorboard_scalars(tmp_path: Path) -> None:
     accumulator = EventAccumulator(str(run_dir))
     accumulator.Reload()
     scalar_tags = set(accumulator.Tags().get("scalars", []))
-    expected_tags = {"Loss/train", "Loss/val", "Accuracy/train", "Accuracy/val"}
+    expected_tags = {"Loss/Train", "Loss/Validation", "Accuracy/Train", "Accuracy/Validation"}
     assert expected_tags.issubset(scalar_tags)
     for tag in expected_tags:
         events = accumulator.Scalars(tag)
         assert [e.step for e in events] == [1, 2]
-
+        if tag.startswith("Accuracy/"):
+            assert all(0.0 <= e.value <= 100.0 for e in events)
 
 def test_frozen_bn_stays_eval_during_train() -> None:
     x = torch.full((4, 3, 4, 4), 10.0)

@@ -392,10 +392,10 @@ def fit_model(
             history["val_loss"].append(val_metrics["loss"])
             history["val_acc"].append(val_metrics["acc"])
 
-            writer.add_scalar("Loss/train", train_metrics["loss"], epoch)
-            writer.add_scalar("Loss/val", val_metrics["loss"], epoch)
-            writer.add_scalar("Accuracy/train", train_metrics["acc"], epoch)
-            writer.add_scalar("Accuracy/val", val_metrics["acc"], epoch)
+            writer.add_scalar("Loss/Train", train_metrics["loss"], epoch)
+            writer.add_scalar("Loss/Validation", val_metrics["loss"], epoch)
+            writer.add_scalar("Accuracy/Train", train_metrics["acc"] * 100.0, epoch)
+            writer.add_scalar("Accuracy/Validation", val_metrics["acc"] * 100.0, epoch)
 
             is_better = val_metrics["acc"] > best_val_acc or (
                 val_metrics["acc"] == best_val_acc and val_metrics["loss"] < best_val_loss
