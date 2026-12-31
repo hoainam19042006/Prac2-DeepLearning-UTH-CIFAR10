@@ -1,2 +1,2 @@
 run_id,data_mode,seed,train_samples,validation_samples,test_samples,batch_size,epochs,optimizer,lr_tl,lr_ft,device,image_size,ft_initialization
-subset_20261231_003750_590894,subset,42,1000,300,500,64,5,adam,0.001,0.0001,cpu,224x224,ImageNet independent
+full_20261231_110219_005500,full,42,40000,10000,10000,64,5,adam,0.001,0.0001,cuda,224x224,ImageNet independent
