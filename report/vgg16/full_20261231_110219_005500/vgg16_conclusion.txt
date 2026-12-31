@@ -1,0 +1,11 @@
+Chế độ dữ liệu: full; Test: 10000 ảnh.
+TL Accuracy: 83.31%, FT Accuracy: 91.33%.
+Fine-tuning có Accuracy cao hơn 8.02 điểm phần trăm trên Test.
+TL best Val Accuracy: 84.03%.
+FT best Val Accuracy: 91.70%.
+TL: Train - Validation Accuracy ở epoch cuối = -3.85 điểm phần trăm.
+FT: Train - Validation Accuracy ở epoch cuối = 6.10 điểm phần trăm.
+VGG16_TL: nhầm nhiều nhất dog thành cat (122 ảnh).
+VGG16_FT: nhầm nhiều nhất dog thành cat (152 ảnh).
+Cần xem đồng thời Loss/Accuracy Train và Validation để nhận xét overfitting.
+Kết quả chịu ảnh hưởng của số lớp được mở và learning rate khác nhau.
