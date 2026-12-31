@@ -36,7 +36,7 @@ Prac2-DeepLearning-UTH-CIFAR10/
 
 | STT | Thành viên | GitHub | Phần phụ trách | Nhiệm vụ cụ thể | Issue |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| **1** | **Hoài Nam** *(Leader)* | `@hoainam19042006` | Phần 1, 3, 4 | Setup môi trường, tiền xử lý CIFAR-10 (`seed=42`), hàm `build_model` (TL & FT), review PR & ghép bài | `#1` |
+| **1** | **Hoài Nam**| `@hoainam19042006` | Phần 1, 3, 4 | Setup môi trường, tiền xử lý CIFAR-10 (`seed=42`), hàm `build_model` (TL & FT), review PR & ghép bài | `#1` |
 | **2** | **Tiến Lợi** | `@TienLoi2006` | Phần 2, 5 (ResNet18) | Phân tích ResNet18; thực nghiệm Hyperparameter (`Adam`/`SGD`, `lr`, `bs`) & so sánh TL vs. FT (`layer4`) | `#2` |
 | **3** | **Minh Huy** | `@huynm8926-arch` | Phần 2, 5, 7 (VGG16) | Phân tích VGG16; huấn luyện VGG16 (TL & FT `features[24:]`), đánh giá Test Set & Confusion Matrix | `#3` |
 | **4** | **Dương Bảo** | `@duonggiabao296-wq` | Phần 2, 5, 7 (DenseNet121) | Phân tích DenseNet121; huấn luyện DenseNet121 (TL & FT `denseblock4`), đánh giá Test Set & Confusion Matrix | `#4` |
