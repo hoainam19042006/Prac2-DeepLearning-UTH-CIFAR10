@@ -1,0 +1,11 @@
+﻿Lớp CIFAR-10,ResNet18 (FT),VGG16 (FT),DenseNet121 (FT),Cao nhất
+airplane,92.9,92.0,94.97,DenseNet121 (FT)
+automobile,94.87,95.09,96.33,DenseNet121 (FT)
+bird,88.97,89.85,92.57,DenseNet121 (FT)
+cat,79.2,82.81,85.03,DenseNet121 (FT)
+deer,89.71,90.75,91.85,DenseNet121 (FT)
+dog,83.99,85.59,89.11,DenseNet121 (FT)
+frog,93.33,94.29,95.34,DenseNet121 (FT)
+horse,93.02,93.35,94.32,DenseNet121 (FT)
+ship,94.51,95.99,95.71,VGG16 (FT)
+truck,94.08,94.02,95.53,DenseNet121 (FT)
